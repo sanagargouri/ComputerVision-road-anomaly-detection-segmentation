@@ -63,5 +63,13 @@ Pleine résolution conservée (1280 × 720), perte BCE + Dice, Adam, early stopp
 RoadAnomaly (Lis et al., EPFL) : le dataset n'est pas inclus dans ce dépôt ; voir sa page officielle et le fichier `credits.txt` fourni avec le dataset pour les sources des images.
 
 
-## Environnement
-Python 3.11.9
+## Versions testées
+Python 3.11.9 (Anaconda)
+tensorflow 2.21.0
+keras 3.15.1
+numpy 2.1.3
+pandas 2.2.3
+matplotlib 3.10.0
+pillow 11.1.0
+scipy 1.15.3
+streamlit 1.45.1
