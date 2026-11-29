@@ -53,7 +53,7 @@ Pleine résolution conservée (1280 × 720), perte BCE + Dice, Adam, early stopp
 
 1. Installer les dépendances : `pip install -r requirements.txt`
 2. Télécharger le dataset RoadAnomaly et le placer dans `data/RoadAnomaly/`.
-3. Télécharger les poids des modèles (trop lourds pour GitHub) : [lien Google Drive](https://drive.google.com/drive/folders/1jlH-Vu_w94kdC4-vUur0XgfjKwHDq02p?usp=drive_link)
+3. Télécharger les poids des modèles et le dataset  : [lien Google Drive](https://drive.google.com/drive/folders/1jlH-Vu_w94kdC4-vUur0XgfjKwHDq02p?usp=drive_link)
    et les placer dans `RoadAnomaly_modeles/`.
 4. Notebook : ouvrir `RoadAnomaly.ipynb` (les cellules d'entraînement rechargent les poids si `REENTRAINER = False`).
 5. Interface : `streamlit run app.py`
