@@ -1,5 +1,9 @@
 # Détection d'obstacles inattendus sur la route (RoadAnomaly)
 
+![](frames/animals06_sheep_roads_lambs.webp)
+
+
+
 Projet du module Deep Learning : segmenter, pixel par pixel, les obstacles inattendus sur la route
 (animaux, cônes, pneus, rochers, charrettes…) à partir du dataset **RoadAnomaly** (60 images 1280 × 720 avec masques),
 en suivant la démarche **CRISP-DM**, puis les présenter dans une interface **Streamlit**.
